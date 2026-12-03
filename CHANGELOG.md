@@ -1,0 +1,17 @@
+# Changelog
+
+## v0.0.4
+
+Started this changelog with a release-by-release account of the repository's development. [Issue #7](https://github.com/SmartCanteenSystem/SmartCanteenSystem/issues/7)
+
+## v0.0.3
+
+Added a progress record with verified release evidence, pending decisions, and instructions for resuming work in a new Codex session. [PR #6](https://github.com/SmartCanteenSystem/SmartCanteenSystem/pull/6)
+
+## v0.0.2
+
+Published the 300-version development backlog with a goal and acceptance check for each version and a defined scope for the v0.0.90 submission. [PR #4](https://github.com/SmartCanteenSystem/SmartCanteenSystem/pull/4)
+
+## v0.0.1
+
+Documented the project's scope, roles, payment rules, and release workflow in `AGENTS.md`. Added a GitHub Actions check for required documentation on pull requests. [PR #2](https://github.com/SmartCanteenSystem/SmartCanteenSystem/pull/2)

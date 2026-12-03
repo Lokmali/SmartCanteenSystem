@@ -4,10 +4,10 @@
 
 | Checkpoint | Version and tag | Commit | Evidence |
 | --- | --- | --- | --- |
-| Last release verified before this document was committed | [v0.0.2](https://github.com/SmartCanteenSystem/SmartCanteenSystem/tree/v0.0.2) | [`0d7700d449b2d28a978b6bfecd81c194b6d0407b`](https://github.com/SmartCanteenSystem/SmartCanteenSystem/commit/0d7700d449b2d28a978b6bfecd81c194b6d0407b) | [Release evidence for #3](https://github.com/SmartCanteenSystem/SmartCanteenSystem/issues/3#issuecomment-7387014914) |
-| Release introducing this record | [v0.0.3](https://github.com/SmartCanteenSystem/SmartCanteenSystem/tree/v0.0.3) | [Resolve the tagged merge SHA on GitHub](https://api.github.com/repos/SmartCanteenSystem/SmartCanteenSystem/commits/v0.0.3) | [Issue #5 and final verification](https://github.com/SmartCanteenSystem/SmartCanteenSystem/issues/5) |
+| Last release verified before this update | [v0.0.3](https://github.com/SmartCanteenSystem/SmartCanteenSystem/tree/v0.0.3) | [`e90a67c9c2a336348c7a878144a171fe8f8310fe`](https://github.com/SmartCanteenSystem/SmartCanteenSystem/commit/e90a67c9c2a336348c7a878144a171fe8f8310fe) | [Release evidence for #5](https://github.com/SmartCanteenSystem/SmartCanteenSystem/issues/5#issuecomment-7387374610) |
+| Release introducing the changelog | [v0.0.4](https://github.com/SmartCanteenSystem/SmartCanteenSystem/tree/v0.0.4) | [Resolve the tagged merge SHA on GitHub](https://api.github.com/repos/SmartCanteenSystem/SmartCanteenSystem/commits/v0.0.4) | [Issue #7 and final verification](https://github.com/SmartCanteenSystem/SmartCanteenSystem/issues/7) |
 
-On the feature branch, v0.0.2 is the verified baseline. After publication, use v0.0.3 as the verified checkpoint once the tag resolves to its merged PR commit and issue #5 is closed with passing CI evidence. The closing comment records the full SHA assigned after this file was committed.
+Use v0.0.4 as the verified checkpoint once the remote tag matches the merged PR and issue #7 is closed with passing CI evidence. The issue's closing comment records the full merge SHA.
 
 ## Completed versions and evidence
 
@@ -15,8 +15,9 @@ On the feature branch, v0.0.2 is the verified baseline. After publication, use v
 | --- | --- | --- | --- |
 | [v0.0.1](https://github.com/SmartCanteenSystem/SmartCanteenSystem/tree/v0.0.1) | Contributor instructions and the pull request docs check. | [a607a79](https://github.com/SmartCanteenSystem/SmartCanteenSystem/commit/a607a793644add3d46236b1d46c4ea40d26d477a) | [Issue #1](https://github.com/SmartCanteenSystem/SmartCanteenSystem/issues/1#issuecomment-7386744464) · [PR #2](https://github.com/SmartCanteenSystem/SmartCanteenSystem/pull/2) · [CI](https://github.com/SmartCanteenSystem/SmartCanteenSystem/actions/runs/47163801728/job/144458222001) |
 | [v0.0.2](https://github.com/SmartCanteenSystem/SmartCanteenSystem/tree/v0.0.2) | Backlog of 300 micro-versions, each with a goal and acceptance check. | [0d7700d](https://github.com/SmartCanteenSystem/SmartCanteenSystem/commit/0d7700d449b2d28a978b6bfecd81c194b6d0407b) | [Issue #3](https://github.com/SmartCanteenSystem/SmartCanteenSystem/issues/3#issuecomment-7387014914) · [PR #4](https://github.com/SmartCanteenSystem/SmartCanteenSystem/pull/4) · [CI](https://github.com/SmartCanteenSystem/SmartCanteenSystem/actions/runs/47165809815/job/144465459413) |
+| [v0.0.3](https://github.com/SmartCanteenSystem/SmartCanteenSystem/tree/v0.0.3) | Resumable progress record and release verification instructions. | [e90a67c](https://github.com/SmartCanteenSystem/SmartCanteenSystem/commit/e90a67c9c2a336348c7a878144a171fe8f8310fe) | [Issue #5](https://github.com/SmartCanteenSystem/SmartCanteenSystem/issues/5#issuecomment-7387374610) · [PR #6](https://github.com/SmartCanteenSystem/SmartCanteenSystem/pull/6) · [CI](https://github.com/SmartCanteenSystem/SmartCanteenSystem/actions/runs/47166984286/job/144469658201) |
 
-The v0.0.3 deliverable is this progress record. Its release receipt is [issue #5](https://github.com/SmartCanteenSystem/SmartCanteenSystem/issues/5). At the next authorized documentation update, copy its verified commit, PR, and CI links into the history above.
+See [CHANGELOG.md](CHANGELOG.md) for what each version delivered.
 
 ## Project status and pending decisions
 
@@ -32,13 +33,13 @@ Verified payment is required before an order may enter the kitchen. Preserve the
 
 ## Next version and exact action
 
-The next planned version is **v0.0.4 — Start the changelog**. Wait for explicit authorization. Once authorized, verify the v0.0.3 release receipt, search GitHub for an existing v0.0.4 issue, and open one only if absent. Set its acceptance check to require a `CHANGELOG.md` entry for each released version with the delivered change and a link to its issue or PR. [Backlog](TODO.md)
+The next planned version is **v0.0.5 — Introduce the project in the README**. Wait for owner authorization. Then verify the v0.0.4 release evidence, search for an existing v0.0.5 issue, and open one if absent. Its acceptance check is that a reviewer can find the project scope, current capabilities, and planning documents from the repository landing page. [Backlog](TODO.md)
 
 ## Resume in a new Codex session
 
 1. Read [AGENTS.md](AGENTS.md) and the relevant row in [TODO.md](TODO.md). Inspect the working tree and current branch before changing anything.
-2. Compare the release receipt with GitHub. Confirm the issue is closed as completed, the linked PR merged into `main`, and the docs check passed on its final head. Compare the PR's merge SHA with the remote tag SHA. For this release, run `git ls-remote --refs origin refs/tags/v0.0.3` and compare the result with issue #5. Later commits on `main` can follow a valid tag.
-3. If a release is interrupted, resume at its first unverified step. For v0.0.3, find the PR through issue #5 or branch `docs/v0.0.3-progress-record`. Check existing CI, merge, and tag state before retrying. Record any mismatch and investigate before closing the issue.
+2. Compare the release receipt with GitHub. Confirm the issue is closed as completed, the linked PR merged into `main`, and the docs check passed on its final head. Compare the PR's merge SHA with the remote tag SHA. For this release, run `git ls-remote --refs origin refs/tags/v0.0.4` and compare the result with issue #7. Later commits on `main` can follow a valid tag.
+3. If a release is interrupted, resume at its first unverified step. For v0.0.4, find the PR through issue #7 or branch `docs/v0.0.4-changelog`. Check existing CI, merge, and tag state before retrying. Record any mismatch and investigate before closing the issue.
 4. At each handoff, update the following fields using verified evidence. Start the next version only with the owner's authorization.
 
 | Handoff field | What to record |
