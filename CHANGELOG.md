@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.0.5
+
+Expanded the README with the current project status, the planned customer and administrator demo, and links to the development documents. [Issue #9](https://github.com/SmartCanteenSystem/SmartCanteenSystem/issues/9)
+
 ## v0.0.4
 
 Started this changelog with a release-by-release account of the repository's development. [Issue #7](https://github.com/SmartCanteenSystem/SmartCanteenSystem/issues/7)
