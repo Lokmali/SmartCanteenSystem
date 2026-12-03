@@ -1,0 +1,22 @@
+name: Docs
+
+on: pull_request
+
+permissions:
+  contents: read
+
+jobs:
+  docs:
+    name: Check project documentation
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Verify required documents and contributor sections
+        run: |
+          test -s README.md
+          test -s AGENTS.md
+          for section in "Scope and submission" "Roles and access" "Payment and kitchen rules" "Issue-to-tag workflow"; do
+            grep -Fx "## $section" AGENTS.md || { echo "::error file=AGENTS.md::Missing section: $section"; exit 1; }
+          done
