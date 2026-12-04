@@ -1,0 +1,35 @@
+name: Micro-version
+description: Plan one authorized version from the development backlog.
+body:
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: Enter the approved version from TODO.md.
+      placeholder: v0.0.6
+    validations:
+      required: true
+
+  - type: input
+    id: goal
+    attributes:
+      label: Goal
+      description: State the single change this version will deliver.
+    validations:
+      required: true
+
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance criteria
+      description: Describe the observable result that will show the goal is complete.
+    validations:
+      required: true
+
+  - type: textarea
+    id: test-plan
+    attributes:
+      label: Test plan
+      description: List the tests or review steps you will run and the evidence you will record.
+    validations:
+      required: true

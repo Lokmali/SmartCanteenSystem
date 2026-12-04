@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.0.6
+
+Added a GitHub issue form for a micro-version. It requires a version, goal, acceptance criteria, and test plan. [Issue #11](https://github.com/SmartCanteenSystem/SmartCanteenSystem/issues/11)
+
 ## v0.0.5
 
 Expanded the README with the current project status, the planned customer and administrator demo, and links to the development documents. [Issue #9](https://github.com/SmartCanteenSystem/SmartCanteenSystem/issues/9)
